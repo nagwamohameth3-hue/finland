@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #004a99;
+  --slate: #333333;
+  --white: #ffffff;
+}
+
+body {
+  @apply font-body text-slate antialiased;
+}
+
